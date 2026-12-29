@@ -1,0 +1,18 @@
+PASS calc_hash
+PASS hash_prefix
+PASS seq_field
+PASS drops_field
+PASS parent_hash
+PASS tx_hash
+PASS add_raw
+PASS acct_root
+TOTAL 8 passed, 0 failed
+PASS C01 src/xrpld/app/ledger/Ledger.cpp:53-68 calculateLedgerHash calc_hash
+PASS C02 src/xrpld/app/ledger/Ledger.cpp:57-68 ledgerMaster hash_prefix
+PASS C03 src/xrpld/app/ledger/Ledger.cpp:57-68 info.seq seq_field
+PASS C04 src/xrpld/app/ledger/Ledger.cpp:57-68 info.drops drops_field
+PASS C05 src/xrpld/app/ledger/Ledger.cpp:57-68 info.parentHash parent_hash
+PASS C06 src/xrpld/app/ledger/Ledger.cpp:57-68 info.txHash tx_hash
+PASS C07 src/libxrpl/protocol/LedgerHeader.cpp:27-41 addRaw add_raw
+PIN 0085a1ff885d6a446369cf73a4430f75af22be55
+TOTAL 7 citations verified, 0 failed
